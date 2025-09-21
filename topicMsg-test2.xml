@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<all>
+    <layer-1 name="1" bandwidth="4">
+        <layer-2 name="2" bandwidth="3">
+            <layer-3 name="5" bandwidth="3">
+                <layer-4 name="8" bandwidth="2"/>
+                <layer-4 name="9" bandwidth="2"/>
+                <layer-4 name="10" bandwidth="2"/>
+            </layer-3>
+            <layer-3 name="6" bandwidth="3">
+                <layer-4 name="11" bandwidth="2"/>
+                <layer-4 name="12" bandwidth="2"/>
+                <layer-4 name="13" bandwidth="2"/>
+            </layer-3>
+            <layer-3 name="7" bandwidth="2"/>
+        </layer-2>
+        <layer-2 name="3" bandwidth="3"/>
+        <layer-2 name="4" bandwidth="2"/>
+    </layer-1>
+</all>

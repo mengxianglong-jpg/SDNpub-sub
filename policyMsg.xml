@@ -21,4 +21,26 @@
             <group>G2</group>
         </targetGroup>
     </policy>
+
+
+<policy>
+        <targetTopic>光纤授时系统:告警:device_end</targetTopic>
+        
+    <targetGroup>
+            <group>G2</group>
+        </targetGroup>
+    </policy>
+<policy>
+        <targetTopic>光纤授时系统:遥控:apply_leave</targetTopic>
+        <targetGroup>
+            <group>G2</group>
+        </targetGroup>
+    </policy>
+
+
+
+
+
+
+
 </policyList>

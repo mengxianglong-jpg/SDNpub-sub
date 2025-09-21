@@ -1,0 +1,10 @@
+wsn,node,port
+wsn1,1,4
+wsn2,2,5
+wsn3,3,6
+wsn4,4,7
+wsn5,5,8
+wsn6,6,9
+wsn7,7,10
+wsn8,8,11
+http://127.0.0.1:2050/wsn-core,8,12

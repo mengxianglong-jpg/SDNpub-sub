@@ -109,6 +109,11 @@
             <artifactId>gson</artifactId>
             <version>2.2.4</version>
         </dependency>
+        <dependency>
+            <groupId>org.python</groupId>
+            <artifactId>jython-standalone</artifactId>
+            <version>2.7.0</version>
+        </dependency>
     </dependencies>
 
     <build>
@@ -127,7 +132,7 @@
                 <version>2.4.4</version>
                 <configuration>
                     <!-- 工程主入口-->
-                    <mainClass>edu.bupt.wangfu.test.pyTest.pyreturn.Send</mainClass>
+                    <mainClass>edu.bupt.wangfu.module.wsnMgr.WsnMgr</mainClass>
                 </configuration>
                 <executions>
                     <execution>
